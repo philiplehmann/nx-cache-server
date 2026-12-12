@@ -1,5 +1,9 @@
 # Nx Custom Remote Cache Server
 
+> [!IMPORTANT]
+> This repository is archived. Development and documentation have moved to [philiplehmann/container](https://github.com/philiplehmann/container).
+> See the new documentation at **https://container.philiplehmann.ch/nx-cache-server/**.
+
 [![Release](https://github.com/philiplehmann/nx-cache-server/actions/workflows/release.yml/badge.svg)](https://github.com/philiplehmann/nx-cache-server/actions/workflows/release.yml)
 
 A lightweight, high-performance Nx cache server that bridges Nx CLI clients with cloud storage providers for caching build artifacts. Built in Rust with a focus on maximum performance and minimal memory usage - less than 4MB during regular operation! 🚀
